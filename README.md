@@ -1,21 +1,17 @@
-```txt
-npm install
-npm run dev
-```
+# Real Estate Hono App
 
-```txt
-npm run deploy
-```
+Backend to Real Estate Hono CLoudflare App
 
-[For generating/synchronizing types based on your Worker configuration run](https://developers.cloudflare.com/workers/wrangler/commands/#types):
+## How TO Run
 
-```txt
-npm run cf-typegen
-```
+1. `pnpm install`
+2. `pnpm run dev`
 
-Pass the `CloudflareBindings` as generics when instantiation `Hono`:
+## Notes
 
-```ts
-// src/index.ts
-const app = new Hono<{ Bindings: CloudflareBindings }>()
-```
+1. Add .dev.vars with
+   ```
+   TURSO_CONNECTION_URL=
+   TURSO_AUTH_TOKEN=
+   FIREBASE_PROJECT_ID=
+   ```

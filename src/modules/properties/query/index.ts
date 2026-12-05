@@ -5,6 +5,8 @@ import { propertiesTable } from "../properties.model";
 export function buildPropertyFilters(query: PropertyQuery) {
   const conditions = [];
 
+  conditions.push(eq(propertiesTable.status, "active"));
+
   // mandatory
   if (query.province) {
     conditions.push(
